@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💳 Оплата по СБП</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            min-height: 100vh; 
+            display: flex; align-items: center; justify-content: center; 
+            color: white;
+        }
+        .container { 
+            background: rgba(255,255,255,0.15); 
+            backdrop-filter: blur(20px); 
+            border-radius: 24px; 
+            padding: 2rem; 
+            text-align: center; 
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+            max-width: 380px; width: 90vw;
+        }
+        h1 { font-size: 2rem; margin-bottom: 1rem; }
+        p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95; }
+        img { 
+            width: 240px; height: 240px; 
+            border-radius: 20px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            margin-bottom: 1.5rem;
+            display: block; margin-left: auto; margin-right: auto;
+        }
+        button { 
+            background: linear-gradient(45deg, #00C851, #00b140); 
+            color: white; border: none; 
+            padding: 1rem 3rem; font-size: 1.2rem; 
+            border-radius: 50px; cursor: pointer; 
+            transition: all 0.3s; font-weight: 600;
+            box-shadow: 0 10px 25px rgba(0,200,81,0.4);
+        }
+        button:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 20px 40px rgba(0,200,81,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💳 Оплата по СБП</h1>
+        <p>Отсканируйте QR-код в приложении банка<br><small>(Сбер, Тинькофф, любой)</small></p>
+        <img src="qr_sbp.jpg" alt="СБП QR-код" onerror="this.src='https://via.placeholder.com/240x240/667eea/ffffff?text=QR+не+найден'">
+        <br>
+        <button onclick="window.close()">✅ Я оплатил</button>
+        <p style="font-size: 0.8rem; margin-top: 1.5rem; opacity: 0.7;">
+            После оплаты нажмите "Проверить оплату" в Telegram
+        </p>
+    </div>
+</body>
+</html>
